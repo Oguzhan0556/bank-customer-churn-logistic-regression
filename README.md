@@ -15,11 +15,11 @@ Bu proje, Logistic Regression kullanarak müşteri kaybını (churn) tahmin etme
 
     Veri analizi sonucunda elde edilen temel bulgular:
 
-        - Müşteri kaybı oranı yaklaşık %20’dir (dengesiz veri seti).
-        - Almanya’daki müşterilerin churn oranı diğer ülkelere göre daha yüksektir.
-        - Aktif olmayan müşterilerin churn olasılığı belirgin şekilde daha fazladır.
-        - Yaş arttıkça churn eğilimi artmaktadır.
-        - Yüksek bakiyeye sahip müşterilerde churn riski daha yüksektir.
+    - Müşteri kaybı oranı yaklaşık %20’dir (dengesiz veri seti).
+    - Almanya’daki müşterilerin churn oranı diğer ülkelere göre daha yüksektir.
+    - Aktif olmayan müşterilerin churn olasılığı belirgin şekilde daha fazladır.
+    - Yaş arttıkça churn eğilimi artmaktadır.
+    - Yüksek bakiyeye sahip müşterilerde churn riski daha yüksektir.
 
 
 3. Model: Logistic Regression
@@ -41,8 +41,8 @@ Bu proje, Logistic Regression kullanarak müşteri kaybını (churn) tahmin etme
 
     Yeni Performans
 
-        - Accuracy: %78
-        - Recall (Churn): 0.47
+    - Accuracy: %78
+    - Recall (Churn): 0.47
 
     Bu değişiklik sayesinde model daha fazla churn müşterisini doğru tespit edebilmiştir. Buna karşılık false positive sayısında artış gözlemlenmiştir.
 
@@ -51,11 +51,11 @@ Bu proje, Logistic Regression kullanarak müşteri kaybını (churn) tahmin etme
 
     Model katsayılarına göre churn üzerinde en etkili değişkenler:
 
-        - Yaş (age) --> Yaş arttıkça churn olasılığı artar  
-        - Aktiflik (active_member) --> Aktif müşteriler daha az churn eder  
-        - Almanya (country_Germany) --> Daha yüksek churn eğilimi  
-        - Bakiye (balance) --> Yüksek bakiyeli müşteriler daha riskli  
-        - Cinsiyet (gender_Male) --> Erkek müşterilerde churn olasılığı daha düşüktür  
+    - Yaş (age) --> Yaş arttıkça churn olasılığı artar  
+    - Aktiflik (active_member) --> Aktif müşteriler daha az churn eder  
+    - Almanya (country_Germany) --> Daha yüksek churn eğilimi  
+    - Bakiye (balance) --> Yüksek bakiyeli müşteriler daha riskli  
+    - Cinsiyet (gender_Male) --> Erkek müşterilerde churn olasılığı daha düşüktür  
 
 
 7. İş Çıkarımları
@@ -69,6 +69,6 @@ Bu proje, Logistic Regression kullanarak müşteri kaybını (churn) tahmin etme
 
     Bu çalışma göstermektedir ki:
 
-        - Dengesiz veri setlerinde model performansı yalnızca accuracy ile değerlendirilmemelidir
-        - Decision threshold ayarı, iş açısından kritik sonuçları iyileştirebilir
-        - Logistic Regression, hem tahmin gücü hem de yorumlanabilirliği ile güçlü bir modeldir
+    - Dengesiz veri setlerinde model performansı yalnızca accuracy ile değerlendirilmemelidir
+    - Decision threshold ayarı, iş açısından kritik sonuçları iyileştirebilir
+    - Logistic Regression, hem tahmin gücü hem de yorumlanabilirliği ile güçlü bir modeldir
